@@ -14,3 +14,7 @@
 ||unif-id.ssp.inmobi.com^
 ||doubleclick.net^
 ||ms.applvn.com^
+||app-measurement.com^
+||log.tiktokv.com^
+||*launches.appsflyersdk.com^
+||browser-intake-*-datadoghq.com^
