@@ -18,3 +18,6 @@
 ||log.tiktokv.com^
 ||*launches.appsflyersdk.com^
 ||browser-intake-*-datadoghq.com^
+||mon-va.byteoversea.com^
+||sf16-static.i18n-pglstatp.com^
+||tnc16-alisg.isnssdk.com^
